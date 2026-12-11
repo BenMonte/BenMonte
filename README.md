@@ -1,30 +1,45 @@
 ### Benjamin Montesinos
-**Math-CS @ UCSD | Full-Stack Development | Software Engineering | Data Analysis**
+**Math-CS Graduate @ UCSD (Dec 2026) | Co-Founder @ Omoggle (50M+ Players) | Full-Stack & Distributed Systems Engineer**
 
-Undergraduate at UC San Diego studying Mathematics-Computer Science. Building production-minded systems in Java/TypeScript/Python. From ecommerce storefronts to data pipelines and analytical tooling.
+UC San Diego Mathematics–Computer Science graduate building high-scale real-time web systems, multi-channel commerce automation, and applied AI tools. Trilingual (English, French, Spanish).
 
 <p>
   <a href="mailto:benjimontesinos@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/benmontesinos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://omoggle.com"><img src="https://img.shields.io/badge/Omoggle-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Omoggle" /></a>
+  <a href="https://silvrstns.com"><img src="https://img.shields.io/badge/SilvrStns-222222?style=for-the-badge&logo=shopify&logoColor=white" alt="SilvrStns" /></a>
 </p>
 
 ---
 
-## Featured Projects
+## Featured Systems & Products
 
 <table>
 <tr>
 <td width="100%" valign="top">
 
-### [SilvrStns](https://github.com/BenMonte/silvrstns)
-Custom ecommerce storefront for my jewelry brand
+### [Omoggle](https://omoggle.com) — Real-Time 1v1 Competitive Video Platform
+Co-Founder & Lead Software Engineer · **50M+ unique players · 1M+ registered · 500K+ MAU · $0 ad spend**
 
-- Next.js 16 App Router with React 19 and Tailwind CSS v4
-- Stripe Checkout with server-side session creation
-- Inventory-aware cart logic and dynamic product pages
-- Integrated backend for Google Analytics 4 and Microsoft Clarity 
+- Architected a v2 microservices rewrite across 5 decoupled services (`FastAPI`, `Next.js 15`, `React 19`, `PostgreSQL`, `Redis`, `NATS JetStream`, `LiveKit/WebRTC`, `Docker Swarm`, `Nginx`) load-tested for **20,000 concurrent users**
+- Eliminated hot-path DB contention via in-memory match state, 6 atomic Redis Lua scripts, and WebSocket push
+- Built 5-stage server-side anti-spoof verification (`MediaPipe`), single-elimination tournaments with live spectating, `WebCodecs` clip rendering, and `Prometheus/Grafana/Sentry` observability (~950 production commits)
+- Built full monetization stack (`Stripe` subscriptions, virtual currency, digital cosmetics, gifting, ads)
 
-`TypeScript` `Next.js` `React` `Tailwind CSS` `Stripe` `Vercel`
+`Python` `FastAPI` `TypeScript` `Next.js` `Redis` `NATS` `PostgreSQL` `LiveKit/WebRTC` `Docker` `Stripe`
+
+</td>
+</tr>
+<tr>
+<td width="100%" valign="top">
+
+### [SilvrStns](https://github.com/BenMonte/silvrstns) — Multi-Channel E-Commerce Brand & Automation Suite
+Founder & Systems Engineer · **$5,000+/month automated revenue · $30K+ cumulative · ~80% gross margins**
+
+- Custom Next.js + React + TypeScript + Tailwind CSS storefront with server-side Stripe Checkout sessions and a streaming OpenAI sizing/styling assistant
+- Autonomous Python operations & growth suite synchronizing **231 SKUs** across Shopify, Etsy, Depop, eBay, and Facebook Marketplace (automated reposting, dynamic offer/review outreach, unified buyer inbox, and a 9:16 vertical video rendering pipeline)
+
+`TypeScript` `Next.js` `Python` `Stripe` `OpenAI API` `Vercel`
 
 </td>
 </tr>
@@ -32,12 +47,10 @@ Custom ecommerce storefront for my jewelry brand
 <td width="100%" valign="top">
 
 ### [Trade Journal Analyzer](https://github.com/BenMonte/Trade-Journal-Analyzer)
-Java CLI that reads Excel trade journals and computes deterministic performance metrics.
+Java CLI engine ingesting 800+ Excel trades via Apache POI and computing 12 deterministic performance metrics.
 
-- Excel ingestion via Apache POI with formula-cell and malformed-row handling
-- 12 metrics computed in pure Java: win rate, expectancy, profit factor, max drawdown, and more
-- Dual JSON + Markdown report output
-- Optional LLM narrative summary via OpenAI (fully skippable)
+- Pure-Java analytics (win rate, expectancy, profit factor, R-multiples, max drawdown) covered by JUnit 5 tests
+- Dual JSON + Markdown report exporters with optional metric-grounded OpenAI summary
 
 `Java` `Maven` `Apache POI` `JUnit 5` `OpenAI API`
 
@@ -47,12 +60,7 @@ Java CLI that reads Excel trade journals and computes deterministic performance 
 <td width="100%" valign="top">
 
 ### [Drugs, Traits & Status: A Behavioral Link](https://github.com/BenMonte/Drugs-Traits-and-Status-A-Behavioral-Link)
-Behavioral data analysis of drug use, personality traits, and socioeconomic status.
-
-- Jupyter notebook pipeline for cleaning, EDA, OLS regression, and correlation matrices
-- Python export script packages findings into structured JSON
-- Java CLI report viewer with interactive section-by-section menu
-- Key finding: personality traits predict substance use better than age or SES
+Behavioral data analysis pipeline (Python/Jupyter OLS regression & EDA) paired with a portable zero-dependency Java CLI report viewer.
 
 `Python` `Jupyter` `Java` `Data Analysis` `Statistics`
 
@@ -62,38 +70,13 @@ Behavioral data analysis of drug use, personality traits, and socioeconomic stat
 
 ---
 
-## Architecture Tradeoffs
-
-| Decision | Why this choice | Tradeoff |
-|---|---|---|
-| Next.js App Router + Stripe server sessions | Keeps payment logic server-side for security; App Router enables streaming and fine-grained caching | Makes more sense when paired with Vercel deployment model |
-| Pure-Java analytics (no Pandas/NumPy) | Deterministic, dependency-light metrics with full test coverage and a single fat JAR artifact | More implementation effort than a Python one-liner, but zero runtime ambiguity |
-| Jupyter → JSON → Java CLI reporting pipeline | Separates exploratory analysis from structured output; Java CLI is portable and dependency-free | Requires a well-defined JSON contract between the Python and Java layers |
-| Tailwind CSS v4 + Turbopack | Fast dev iteration with zero-config utility classes and near-instant HMR | Utility-first CSS can be verbose in markup; Turbopack is still maturing |
-
----
-
-## Engineering Snapshot
-
-- Undergraduate at UC San Diego studying Mathematics-Computer Science
-- Building and shipping across full-stack, data analysis, and tooling layers
-- Comfortable working end-to-end in software
-- Interested in backend engineering, data-driven systems, and practical AI applications
-- Experienced with APIs, analytics workflows, and production-style project development
-- Enjoy turning ideas into working products with clean, maintainable code
-
----
-
 ## Core Stack
 
-**Languages:** Java, TypeScript, Python, SQL, C, C++, Bash/Shell  
-**Frontend:** Next.js, React, Tailwind CSS  
-**Backend:** Next.js API Routes, Express, Node.js, REST APIs  
-**Data:** PostgreSQL, Jupyter, Data Analysis, Apache POI  
-**Infra / Dev Tools:** Vercel, Docker, Git, GitHub Actions, Maven, Linux/Unix  
-**Integrations / APIs:** Stripe API, OpenAI API, Shippo API, Google Analytics 4, Microsoft Clarity  
-**Testing / Tooling:** JUnit 5, VS Code, LaTeX
+**Languages:** Python, TypeScript, JavaScript, Java, C, C++, SQL, Bash  
+**Backend & Real-Time:** FastAPI, Node.js, PostgreSQL, Redis, NATS JetStream, LiveKit/WebRTC, MediaPipe  
+**Frontend & Commerce:** Next.js, React, Tailwind CSS, Stripe API, OpenAI API  
+**Infrastructure:** Docker, Nginx, AWS, Vercel, Prometheus/Grafana, GitHub Actions, Linux
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,typescript,python,postgres,docker,nextjs,react,tailwind,vercel,linux,git&theme=light&perline=11" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,java,cpp,fastapi,nextjs,react,postgres,redis,docker,nginx,aws,linux,git&theme=light&perline=14" alt="Tech stack" />
 </p>
